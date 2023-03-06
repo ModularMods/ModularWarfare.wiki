@@ -71,7 +71,7 @@
 
 > 可以自定义对应动画阶段的音效，对应load
 
-* weaponUnoad
+* weaponUnload
 
 > 可以自定义对应动画阶段的音效，对应unload
 ## 渲染配置[render]
